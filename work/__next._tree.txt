@@ -2,4 +2,4 @@
 :HL["/_next/static/media/UncutSans_Variable-s.p.0lcyyqsk4xf1n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"KKrznaiqIKddIL6X99Tov","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qnR61SSRqHaAA3DpbmKOa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
